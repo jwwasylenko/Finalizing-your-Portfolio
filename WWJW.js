@@ -35,7 +35,7 @@ const projects = {
     title: "Susgrainable",
     type: "UX strategy · Brand storytelling",
     description: "UX and digital strategy work completed with Riipen Labs for the sustainable food brand.",
-    image: "images/Susgrainable FIgma FIle.png",
+    image: "images/Susgrainable FIgma File.png",
     alt: "Susgrainable brand identity",
     index: "05 / 05",
   },
